@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Aniversário! ✨</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Fundo Estrelado Persistente -->
+    <div class="stars-container"></div>
+
+    <!-- TELA INICIAL: O PRESENTE -->
+    <section id="welcome-screen" class="active">
+        <div class="gift-box-container">
+            <div class="gift-emoji" id="gift-btn">🎁</div>
+            <h1 class="welcome-title">Clique aqui para pegar seu presente!</h1>
+            <button class="btn-primary" id="open-btn">Abrir presente</button>
+        </div>
+    </section>
+
+    <!-- TELA PRINCIPAL: MENSAGEM E CARTA -->
+    <section id="main-screen" class="hidden">
+        <!-- Controle de Música Flutuante -->
+        <div class="audio-control" id="audio-toggle" title="Pausar/Reproduzir">🎵</div>
+
+        <div class="main-content">
+            <h1 class="main-title">🎉 Feliz Aniversário! 🎂</h1>
+            <p class="main-subtitle">Espero que seu dia seja cheio de felicidade, saúde, conquistas e momentos inesquecíveis.</p>
+            <p class="main-subtitle">Que você continue sendo essa pessoa incrível. Feliz aniversário! ✨</p>
+            
+            <button class="btn-primary" id="read-letter-btn">Ler um recado 💌</button>
+
+            <!-- CONTAINER DO ENVELOPE / CARTA -->
+            <div id="envelope-wrapper" class="hidden-element">
+                <div class="letter-card">
+                    
+                    <!-- Moldura Elegante para as Fotos (Slide CSS) -->
+                    <div class="photo-frame">
+                        <img src="foto1.jpg" alt="Momento Especial 1" class="slide-photo">
+                        <img src="foto2.jpg" alt="Momento Especial 2" class="slide-photo">
+                    </div>
+
+                    <!-- Texto com Efeito Máquina de Escrever -->
+                    <div class="typewriter-container">
+                        <p id="typewriter-text"></p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Áudio Local (BK’ - Amém, Amém) -->
+    <audio id="bg-music" src="music.mp3" loop></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
